@@ -1,3 +1,5 @@
+![A Docker logo and a Bahai 9 Star](https://images.mitch.science/i/6b4d2e6f-7eac-4689-a17a-c88060c0eb18.jpg)
+
 # A dockerized version of a tool developed by Dragfyre
 This is a way for users to build Dockerized versions of Dragfyre's NodeJS-based Badí Calendar solver. Now you can can get a Badí calendar date on your shell, website, or boat!
 
