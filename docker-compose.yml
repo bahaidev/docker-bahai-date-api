@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  bahai-date-api:
+    build: .
+    ports:
+      - "1844:1844"
+    restart: unless-stopped
